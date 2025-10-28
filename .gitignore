@@ -1,0 +1,58 @@
+/img
+*.png
+*.jpg
+*.gif
+*.svg
+
+*.txt
+ 
+# Node / paquetes
+# Ignorar dependencias instaladas
+node_modules/
+
+# Archivos de lock y shrinkwrap
+package-lock.json
+npm-shrinkwrap.json
+yarn.lock
+pnpm-lock.yaml
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Salidas de build / bundlers
+dist/
+build/
+out/
+lib/
+
+# Cobertura y reportes
+coverage/
+.nyc_output/
+
+# Cachés y temporales
+.cache/
+.cache-loader/
+tmp/
+temp/
+
+# Otras carpetas de dependencias
+bower_components/
+jspm_packages/
+
+# Archivos de entorno (a menudo contienen secrets)
+.env
+.env.local
+.env.*.local
+
+# IDE / sistema
+.DS_Store
+.vscode/
+.idea/
+
+# Misc
+.eslintcache
+*.tgz
